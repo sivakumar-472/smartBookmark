@@ -35,8 +35,6 @@ export default function AuthProvider({
   return (
     <SessionContextProvider 
       supabaseClient={supabaseClient}
-      autoRefreshToken={true}
-      persistSession={true}
     >
       {children}
     </SessionContextProvider>
